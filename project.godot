@@ -11,5 +11,6 @@ config_version=5
 [application]
 
 config/name="poke-survivor"
+run/main_scene="uid://7jdlfgltoflo"
 config/features=PackedStringArray("4.5", "Forward Plus")
 config/icon="res://icon.svg"
